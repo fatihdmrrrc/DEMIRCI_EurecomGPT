@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-vteecrnhpa-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/demircieurecomgpt-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-9bcf1c",
+    "chat_replies": 3,
+    "instance": "344b4a54",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be to soun talken of the wrong,\nThat when her officle and and of dumblinm.\nBy m",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "ea18a936",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
